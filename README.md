@@ -6,7 +6,10 @@
 </p>
 
 <p align="center">
-  Arim Lee · Hyunsun Hwang · Changki Lee
+  Arim Lee · Hyunsun Hwang · Changki Lee<sup>*</sup>
+</p>
+<p align="center">
+  <sup>*</sup>Corresponding author
 </p>
 
 <p align="center">
@@ -187,6 +190,5 @@ separately.
 
 ## References
 
-- 이아림, 황현선, 이창기. “LLM 출력 언어 제어를 위한 MMR 기반 언어 특화
-  뉴런 집합 선택.” *한국정보과학회 2026 한국컴퓨터종합학술대회 논문집
-  (KCC 2026)*, pp. 762–764, 2026. [Paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929452)
+- 이아림, 황현선, 이창기. “LLM 출력 언어 제어를 위한 MMR 기반 언어 특화 뉴런 집합 선택.” *한국정보과학회 2026 한국컴퓨터종합학술대회 논문집 (KCC 2026, Oral)*, pp. 762–764, 2026. [Paper](https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12929452)
+- 이아림, 황현선, 이창기. “개별 뉴런을 넘어: 언어 특화 뉴런 기반 SNMF 특징 분해를 통한 LLM 출력 언어 제어.” *제38회 한글 및 한국어 정보처리 학술대회 논문집 (HCLT 2026, Oral)*, pp. 20–25, 2026. [Paper](https://www.koreascience.kr/article/CFKO202630154053927.pdf)
