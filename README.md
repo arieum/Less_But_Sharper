@@ -169,13 +169,6 @@ Run the dependency-free repository checks with:
 python -m unittest discover -s tests
 ```
 
-## Reproducibility scope
-
-This package was curated from experiment sources dated no later than
-**2026-09-30**, matching the requested pre-October snapshot. Renaming and small
-portability edits are documented in [docs/PROVENANCE.md](docs/PROVENANCE.md).
-No post-cutoff training or experiment code is included.
-
 ## Citation
 
 **Citation coming soon.** The ACL Anthology entry will be added after
